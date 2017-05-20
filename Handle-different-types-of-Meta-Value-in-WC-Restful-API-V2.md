@@ -4,7 +4,7 @@ The following steps will show your how to deserialize meta value in correct obje
 
 ### 1. Follow the page below to use JSON.NET in your project.
 
-    [How to use JSON.NET in WooCommerce.NET](https://github.com/XiaoFaye/WooCommerce.NET/wiki/How-to-use-JSON.NET-in-WooCommerce.NET)
+[How to use JSON.NET in WooCommerce.NET](https://github.com/XiaoFaye/WooCommerce.NET/wiki/How-to-use-JSON.NET-in-WooCommerce.NET)
 
 ### 2. Now try to deserialize a json string with customized meta value type, you can see it will be deserialize into a JObject or JArray. It's difficult to get the information we want.
 
