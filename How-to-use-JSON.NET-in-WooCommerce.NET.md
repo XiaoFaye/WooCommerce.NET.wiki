@@ -2,7 +2,7 @@
 2. Add Json.NET reference to your project.
 3. Define your own RESTAPI class as below:
 
-```
+```cs
     public class MyRestAPI : RestAPI
     {
         public MyRestAPI(string url, string key, string secret, bool authorizedHeader = true, 
@@ -24,7 +24,7 @@
     }
 ```
 4. Now use your RESTAPI class to make Restful calls
-```
+```cs
 using WooCommerceNET.WooCommerce.v2;
 using WooCommerceNET.WooCommerce.v2.Extension;
 
